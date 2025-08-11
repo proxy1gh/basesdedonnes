@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
+    }
+  ],
+  "env": {
+    "POLLUTION_DB_USER": "@pollution-db-user",
+    "POLLUTION_DB_PASSWORD": "@pollution-db-password",
+    "POLLUTION_DB_SERVER": "@pollution-db-server",
+    "POLLUTION_DB_NAME": "@pollution-db-name",
+    "PRECIPITATION_DB_USER": "@precipitation-db-user",
+    "PRECIPITATION_DB_PASSWORD": "@precipitation-db-password",
+    "PRECIPITATION_DB_SERVER": "@precipitation-db-server",
+    "PRECIPITATION_DB_NAME": "@precipitation-db-name",
+    "TEMPERATURE_DB_USER": "@temperature-db-user",
+    "TEMPERATURE_DB_PASSWORD": "@temperature-db-password",
+    "TEMPERATURE_DB_SERVER": "@temperature-db-server",
+    "TEMPERATURE_DB_NAME": "@temperature-db-name"
+  }
+}
